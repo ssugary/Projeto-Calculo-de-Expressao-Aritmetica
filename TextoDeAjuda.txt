@@ -1,0 +1,41 @@
+Olá! :)
+Esse programa calcula operações com a notação polonesa reversa (e de brinde implementa uma árvore binária kk)
+As operações envolvem números inteiros e o programa suporta apenas 4 operações:
+
+    + : adição
+    - : subtração
+    x : multiplicação
+    / : divisão
+
+As expressões algebricas devem ser formadas com valores numéricos seguidos de seus operadores.
+
+Ex:
+        1 2 + 3 x <-----> (1 + 2) x 3
+        3 4 / 5 - 9 + <-> ((3 / 4) - 5) + 9
+
+Para iniciar o programa você terá duas opções: 
+
+1) Linha de comando:
+Após compilar, rode o programa da seguinte forma:
+
+    ./<nome> calc <expressão algébrica>
+    
+Ou também:
+
+    ./<nome> <expressão algébrica>
+
+O programa retornará o resultado das operações!
+
+2) Entrada padrão:
+Após compilar, rode o programa da seguinte forma:
+
+    ./<nome>
+
+O programa irá perguntar a sequência de operações que irá realizar.
+Após enviar a sequência, o programa retornará o resultado da operação!
+
+Lembre-se que sempre pode voltar nessa tela de ajuda com:
+
+    ./<nome> -h
+
+Divirta-se! :)
